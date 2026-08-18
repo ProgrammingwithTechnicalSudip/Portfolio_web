@@ -19,6 +19,3 @@ Sudip_Portfolio/
 
 ## Run
 Open `index.html` in any modern browser. An internet connection is only required for the Bootstrap CDN, Bootstrap Icons and Google Fonts.
-
-## Resume Source
-Portfolio content was created from the supplied Sudip Karmakar resume, including education, skills, certifications, projects and contact information.
